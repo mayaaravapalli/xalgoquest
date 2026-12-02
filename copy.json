@@ -161,6 +161,26 @@
    "name": "Not interested in video row",
    "icon": "play",
    "note": "Brand new. Set to 0 for now"
+  },
+  "CompletionWeight": {
+   "name": "Watch to the end",
+   "icon": "play",
+   "note": "Brand new. Videos over 30 seconds. Set to 0 for now"
+  },
+  "VideoCarouselValueModelWeight": {
+   "name": "Feed score in video row",
+   "icon": "play",
+   "note": "Brand new. Set to 0 for now"
+  },
+  "VideoCarouselValueModelDwellTimeWeight": {
+   "name": "Time spent in video row",
+   "icon": "clock",
+   "note": "Only counts once the feed score in the video row is on"
+  },
+  "VideoCarouselValueModelVideoContinuationWeight": {
+   "name": "Keep watching, feed score",
+   "icon": "play",
+   "note": "Only counts once the feed score in the video row is on"
   }
  },
  "days": {
@@ -1749,6 +1769,85 @@
     "tech"
    ],
    "hype": 3
+  },
+  "2026-12-02": {
+   "title": "Not interested hits harder",
+   "story": "Posts you would likely mark not interested lose more points. Grok can now label posts as negative.",
+   "extra": [
+    [
+     "Grok rates posts for doom, outrage and uplift, and labels the negative ones",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "The ranking model is told which posts carry labels like that",
+     "off",
+     "on",
+     "switch"
+    ],
+    [
+     "Push negative posts down the feed",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "See less often button hides the video row for 72 hours",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Prediction that you finish a video of 30 seconds or more",
+     null,
+     "added, worth 0 points",
+     "new"
+    ],
+    [
+     "Video row can rank with the main feed's scoring",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Skip saved posts when you pull to refresh",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "New account filter can check several rules at once, like reports and not interested taps",
+     null,
+     "no rules set yet",
+     "new"
+    ],
+    [
+     "Feed looks up engagement totals for each author",
+     null,
+     "on",
+     "new"
+    ],
+    [
+     "Your time zone is sent along when ads are picked",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Tell the ranking model which posts are near copies",
+     null,
+     "off by default",
+     "new"
+    ]
+   ],
+   "tags": [
+    "weights",
+    "safety",
+    "video",
+    "ads"
+   ],
+   "hype": 5
   }
  }
 }
