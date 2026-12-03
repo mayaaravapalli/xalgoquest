@@ -1848,6 +1848,61 @@
     "ads"
    ],
    "hype": 5
+  },
+  "2026-12-03": {
+   "title": "Small account boost checks language",
+   "story": "The small account boost now sticks to languages you read. A local law rule for gambling posts arrives, off by default.",
+   "extra": [
+    [
+     "Small account boost only picks posts in a language you understand",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Rule that withholds gambling posts where local law requires it",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Rule that hid mild adult posts from new accounts",
+     "in the code",
+     "removed",
+     "gone"
+    ],
+    [
+     "Abuse rules skip your reply when you answer someone who replied to you",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Under the Hood explains labels for posts that bait replies, shares or clicks",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Video row watch counts sent to the ranking model",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Extra prediction values passed to the final ranking step",
+     null,
+     "none set yet",
+     "new"
+    ]
+   ],
+   "tags": [
+    "creators",
+    "safety",
+    "legal",
+    "video"
+   ],
+   "hype": 3
   }
  }
 }
