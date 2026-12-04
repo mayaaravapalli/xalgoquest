@@ -1903,6 +1903,60 @@
     "video"
    ],
    "hype": 3
+  },
+  "2026-12-04": {
+   "title": "Government accounts skip abuse rules",
+   "story": "Automated abuse rules now always skip government verified accounts. A filter for mild adult posts arrives, off by default.",
+   "extra": [
+    [
+     "Automated abuse rules always skip grey badge government accounts",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Hide mild adult posts from accounts you do not follow, unless your history shows you view them",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Video row only picks posts with a single video",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Ranking model can be sent a list of accounts you follow",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Grok reads up to 10 images or videos per article",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Who to follow box asks for the classic header and footer style",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Old connection path for loading your activity history",
+     "in the code",
+     "removed",
+     "gone"
+    ]
+   ],
+   "tags": [
+    "safety",
+    "video",
+    "tech"
+   ],
+   "hype": 3
   }
  }
 }
