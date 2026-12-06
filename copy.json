@@ -1957,6 +1957,67 @@
     "tech"
    ],
    "hype": 3
+  },
+  "2026-12-05": {
+   "title": "Ranking service scores posts",
+   "story": "The ranking service now works out post scores itself, with the same points. A new ad filter arrives, off by default.",
+   "extra": [
+    [
+     "Ranking service works out post scores itself",
+     "off",
+     "on",
+     "switch"
+    ],
+    [
+     "Ranking service adjusts like, reply, repost, quote, click and share predictions to each person's habits",
+     "off",
+     "on",
+     "switch"
+    ],
+    [
+     "Drop an ad when the same account already has a regular post in your feed",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Hide the video row for 4 hours after you keep ignoring it",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Finishing a video multiplies the watch time score instead of adding its own points",
+     null,
+     "set to zero for now",
+     "new"
+    ],
+    [
+     "Engagement counts load for posts in the immersive video feed",
+     "off",
+     "on",
+     "switch"
+    ],
+    [
+     "Abuse rules also skip your reply when the post quoted you or sits in your own thread",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Abuse rules skip a reply when the post above it cannot be loaded",
+     null,
+     "added",
+     "new"
+    ]
+   ],
+   "tags": [
+    "tech",
+    "ads",
+    "video",
+    "safety"
+   ],
+   "hype": 3
   }
  }
 }
