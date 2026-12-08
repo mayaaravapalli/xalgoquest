@@ -2018,6 +2018,61 @@
     "safety"
    ],
    "hype": 3
+  },
+  "2026-12-08": {
+   "title": "Two filters switch on",
+   "story": "Mild adult posts from accounts you do not follow are now hidden. Ads skip accounts already in your feed.",
+   "extra": [
+    [
+     "Hide mild adult posts from accounts you do not follow, unless your history shows you view them",
+     "off",
+     "on",
+     "switch"
+    ],
+    [
+     "Drop an ad when the same account already has a regular post in your feed",
+     "off",
+     "on",
+     "switch"
+    ],
+    [
+     "Bring the video row back sooner for people who tap it",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Reuse saved ranking work when your feed loads stored posts",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Tapping the video row resets the count of times you ignored it, after a 10 minute gap",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Abuse rules remember account trust checks for 5 minutes",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Grok falls back to a backup copy when a high quality video fails to load",
+     null,
+     "added",
+     "new"
+    ]
+   ],
+   "tags": [
+    "safety",
+    "ads",
+    "video",
+    "tech"
+   ],
+   "hype": 4
   }
  }
 }
