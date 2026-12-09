@@ -2073,6 +2073,55 @@
     "tech"
    ],
    "hype": 4
+  },
+  "2026-12-09": {
+   "title": "Adult post filter off again",
+   "story": "The filter hiding mild adult posts from accounts you do not follow is switched back off. New ad timing switches arrive, off by default.",
+   "extra": [
+    [
+     "Hide mild adult posts from accounts you do not follow, unless your history shows you view them",
+     "on",
+     "off",
+     "switch"
+    ],
+    [
+     "Show the first ad only after a set number of posts at the top of your feed",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Show fewer ads further down your feed, keeping the first one",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Hide the video row for longer each time you see it again",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Grok can read subtitles on videos",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Feed servers retry their connections for up to 20 seconds",
+     null,
+     "added",
+     "new"
+    ]
+   ],
+   "tags": [
+    "safety",
+    "ads",
+    "video",
+    "tech"
+   ],
+   "hype": 4
   }
  }
 }
