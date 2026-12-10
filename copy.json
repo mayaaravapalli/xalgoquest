@@ -2122,6 +2122,55 @@
     "tech"
    ],
    "hype": 4
+  },
+  "2026-12-10": {
+   "title": "Repeat posts get removed",
+   "story": "The ranking service now drops posts that repeat a post, photo or video already higher in your feed.",
+   "extra": [
+    [
+     "Ranking service drops posts that repeat a post, photo or video ranked higher",
+     "off",
+     "on",
+     "switch"
+    ],
+    [
+     "Tell the ranking model which posts are near copies",
+     "off",
+     "on",
+     "switch"
+    ],
+    [
+     "See less often button hides the video row for (button still off by default)",
+     "72 hours",
+     "720 hours",
+     "harsher"
+    ],
+    [
+     "How alike two videos must be for the lookalike video check to skip one",
+     "0.72",
+     "0.75",
+     "softer"
+    ],
+    [
+     "Lookalike video check uses a different matching model",
+     null,
+     "changed",
+     "new"
+    ],
+    [
+     "Safety rules for post detail views join the new rules engine",
+     null,
+     "added",
+     "new"
+    ]
+   ],
+   "tags": [
+    "discovery",
+    "video",
+    "safety",
+    "tech"
+   ],
+   "hype": 4
   }
  }
 }
