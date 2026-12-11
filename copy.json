@@ -2171,6 +2171,47 @@
     "tech"
    ],
    "hype": 4
+  },
+  "2026-12-11": {
+   "title": "Refresh rescoring switch added",
+   "story": "A new switch lets a pull to refresh score your saved posts again. It is off by default.",
+   "extra": [
+    [
+     "Score saved posts again when you pull to refresh",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Spot checks that saved safety labels on posts match the main copy",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Saved safety labels on a post can be cleared early when they change",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Grok sees which account and post a photo or video belongs to",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Model training counts posts cut from oversized batches",
+     null,
+     "added",
+     "new"
+    ]
+   ],
+   "tags": [
+    "tech",
+    "safety"
+   ],
+   "hype": 2
   }
  }
 }
