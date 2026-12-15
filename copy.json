@@ -140,7 +140,7 @@
   "PostVideoWeight": {
    "name": "Post a video",
    "icon": "camera",
-   "note": "Renamed from reply with a video. Set to 0 for now"
+   "note": "Was 0 until Dec 15. Now one of the biggest lifts"
   },
   "VideoCarouselWeightedScoreWeight": {
    "name": "Main score in video row",
@@ -2212,6 +2212,56 @@
     "safety"
    ],
    "hype": 2
+  },
+  "2026-12-15": {
+   "title": "Posting a video now counts",
+   "story": "Posts likely to make you post a video get a big lift, and quotes count more. Not interested costs more.",
+   "extra": [
+    [
+     "How many of your past actions the ranking model reads",
+     "1024",
+     "2048",
+     "buff"
+    ],
+    [
+     "Under the Hood card below each post showing its top signals",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "That card can also show the exact score numbers",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Rescoring switch now covers every feed load, not only pull to refresh",
+     null,
+     "still off by default",
+     "new"
+    ],
+    [
+     "Grok checks videos for hidden overlays",
+     null,
+     "added, 1% of eligible posts",
+     "new"
+    ],
+    [
+     "Some ads only sit next to posts Grok scores as fully safe",
+     null,
+     "off by default",
+     "new"
+    ]
+   ],
+   "tags": [
+    "big",
+    "weights",
+    "video",
+    "safety",
+    "ads"
+   ],
+   "hype": 5
   }
  }
 }
