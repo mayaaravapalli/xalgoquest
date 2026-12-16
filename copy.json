@@ -2262,6 +2262,55 @@
     "ads"
    ],
    "hype": 5
+  },
+  "2026-12-16": {
+   "title": "Other account filter added",
+   "story": "A new filter can hide posts you already saw on another account on the same device. It is off by default.",
+   "extra": [
+    [
+     "Hide posts you already saw on another account on this device",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Skip posts already shown to you on your other devices, like phone and web",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "New score for how long you stay on X in the next 5 minutes",
+     null,
+     "added, worth 0 points for now",
+     "new"
+    ],
+    [
+     "Grok checks videos for hidden overlays",
+     "1% of eligible posts",
+     "5% of eligible posts",
+     "harsher"
+    ],
+    [
+     "Ranking service is told when a video has another app's watermark, barely moves or is low quality",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Safety rules for search results join the new rules engine",
+     null,
+     "added",
+     "new"
+    ]
+   ],
+   "tags": [
+    "discovery",
+    "video",
+    "safety",
+    "tech"
+   ],
+   "hype": 3
   }
  }
 }
