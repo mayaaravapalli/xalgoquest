@@ -2311,6 +2311,93 @@
     "tech"
    ],
    "hype": 3
+  },
+  "2026-12-17": {
+   "title": "Staying longer now counts",
+   "story": "Posts likely to keep you on X for the next 5 minutes now earn a small bonus.",
+   "extra": [
+    [
+     "Points per second you are predicted to stay on X in the next 5 minutes",
+     "0",
+     "0.000225",
+     "buff"
+    ],
+    [
+     "Ranking model is told how long you have been scrolling, how far, and the gap since your last visit",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Under the Hood card can attach to the post itself instead of its own row",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Spam labels can record which rule was broken, like quote spam or link spam",
+     null,
+     "added",
+     "new"
+    ],
+    [
+     "Following feed posts carry their safety label names",
+     null,
+     "added",
+     "new"
+    ]
+   ],
+   "tags": [
+    "big",
+    "weights",
+    "safety",
+    "tech"
+   ],
+   "hype": 5
+  },
+  "2026-12-18": {
+   "title": "Explore bonus goes up",
+   "story": "The Explore bonus rises from 0.015 to 0.02. Grok's hidden video overlay check drops back to 1% of posts.",
+   "extra": [
+    [
+     "Grok checks videos for hidden overlays",
+     "5% of eligible posts",
+     "1% of eligible posts",
+     "softer"
+    ],
+    [
+     "Grok is told that normal motion and scene cuts are not a hidden overlay",
+     null,
+     "changed",
+     "new"
+    ],
+    [
+     "Let posts from people you follow skip the other account filter",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Video row can skip posts carrying chosen safety labels",
+     null,
+     "list empty by default",
+     "new"
+    ],
+    [
+     "Low quality video flags follow reposts and reused clips back to the original post",
+     null,
+     "added",
+     "new"
+    ]
+   ],
+   "tags": [
+    "big",
+    "weights",
+    "video",
+    "safety",
+    "discovery"
+   ],
+   "hype": 5
   }
  }
 }
