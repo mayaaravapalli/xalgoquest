@@ -2398,6 +2398,74 @@
     "discovery"
    ],
    "hype": 5
+  },
+  "2026-12-23": {
+   "title": "Fewer ads for heavy users",
+   "story": "The most active free accounts now get about 14% fewer ads. Betting company posts can be hidden in Australia and the UK.",
+   "extra": [
+    [
+     "Fewer ads based on how active you are (not Premium)",
+     "off",
+     "on",
+     "switch"
+    ],
+    [
+     "Share of ads the most active accounts keep",
+     null,
+     "86%, at least 3 posts apart",
+     "new"
+    ],
+    [
+     "Lighter users see their first ad only after 5 posts at the top of the feed",
+     null,
+     "on",
+     "new"
+    ],
+    [
+     "Hide licensed betting accounts you do not follow, if you opted out of gambling posts",
+     null,
+     "Australia and UK only",
+     "new"
+    ],
+    [
+     "Six new \"dormant\" scores for posts from people you follow, like likes, reposts and reading time",
+     null,
+     "added, worth 0 points for now",
+     "new"
+    ],
+    [
+     "Grok checks videos for hidden overlays",
+     "1% of eligible posts",
+     "100% of eligible posts",
+     "harsher"
+    ],
+    [
+     "Followers a thread needs before the dedicated reply spam model checks its replies",
+     "125,000",
+     "100,000",
+     "harsher"
+    ],
+    [
+     "Minimum likes filter for brand new accounts no longer covers people returning to X (still off by default)",
+     "in the code",
+     "removed",
+     "gone"
+    ],
+    [
+     "Video row treats clips as repeats on a broader match",
+     "3 levels",
+     "1 level",
+     "harsher"
+    ]
+   ],
+   "tags": [
+    "big",
+    "ads",
+    "safety",
+    "legal",
+    "video"
+   ],
+   "hype": 4
   }
  }
 }
