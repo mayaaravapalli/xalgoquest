@@ -2466,6 +2466,53 @@
     "video"
    ],
    "hype": 4
+  },
+  "2026-12-24": {
+   "title": "Reply spam check widens",
+   "story": "Replies under accounts with 75,000 followers now get the dedicated spam check, down from 100,000. No score points changed.",
+   "extra": [
+    [
+     "Followers a thread needs before the dedicated reply spam model checks its replies",
+     "100,000",
+     "75,000",
+     "harsher"
+    ],
+    [
+     "Re-rank saved posts right after you tap Not interested on the home feed",
+     null,
+     "off by default",
+     "new"
+    ],
+    [
+     "Grok's deeper safety review thinks step by step only on posts with 128 or more likes",
+     "every post it reviewed",
+     "128+ likes only",
+     "softer"
+    ],
+    [
+     "How long the feed reuses an author's engagement counts before refreshing",
+     "60 seconds",
+     "180 seconds",
+     "new"
+    ],
+    [
+     "Ranking request has a new slot for video watch times",
+     null,
+     "added, empty for now",
+     "new"
+    ],
+    [
+     "Grok fetches a video from backup storage when the download fails",
+     "server errors only",
+     "connection errors too",
+     "new"
+    ]
+   ],
+   "tags": [
+    "safety",
+    "tech"
+   ],
+   "hype": 2
   }
  }
 }
